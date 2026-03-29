@@ -11,6 +11,7 @@ Este proyecto es un portafolio personal estático desarrollado como parte de la 
 ## URL de GitHub Pages
 
 - **GitHub Pages:** [https://guinovi.github.io/tsds-frontend-portafolio/](https://guinovi.github.io/tsds-frontend-portafolio/)
+- **Vercel:** [https://tsds-frontend-portafolio.vercel.app/](https://tsds-frontend-portafolio.vercel.app/)
 
 ---
 
