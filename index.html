@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Guillermo Novillo</title>
+    <!-- Importación de Google Fonts: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Viniculación de estilos CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Comentario 1: Cabecera principal del sitio. 
+         Mejora futura: Implementar un menú hamburguesa para dispositivos móviles con JS. -->
+    <header>
+        <h1>Guillermo Novillo</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#tarjetas">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Comentario 2: Sección de presentación personal. 
+             Mejora futura: Añadir una animación de entrada (fade-in) al cargar la página. -->
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <div class="perfil-container">
+                <img src="img/avatar.jpg" alt="Guillermo Novillo" class="avatar">
+                <p>
+                    Hola, soy Guillermo Novillo. Soy un apasionado del desarrollo de software con un enfoque integral, 
+                    especialmente interesado en la lógica de backend y la arquitectura de sistemas. 
+                    Actualmente centro mi desarrollo profesional en Python, aunque cuento con una sólida experiencia en 
+                    el ecosistema de JavaScript y Node.js, lo que me permite abordar proyectos desde múltiples perspectivas técnicas.
+                </p>
+                <div class="botones-sociales">
+                    <a href="https://github.com/guinovi" target="_blank" class="btn">GitHub</a>
+                    <a href="https://www.linkedin.com/in/guillermo-novillo-551367144/" target="_blank" class="btn">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comentario 3: Sección de tarjetas de proyectos destacados. 
+             Mejora futura: Integrar la API de GitHub para mostrar los repositorios dinámicamente. -->
+        <section id="tarjetas">
+            <h2>Proyectos Destacados</h2>
+            <div class="grid-tarjetas">
+                <article class="tarjeta">
+                    <h3>MG Seguridad</h3>
+                    <p>Sitio web corporativo para empresa de seguridad electrónica, sistemas de cámaras y alarmas.</p>
+                    <a href="https://guinovi.github.io/mgseg/" target="_blank">Ver Proyecto</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>Jugando JS</h3>
+                    <p>Aplicación de juegos clásicos (Tateti/4 en raya) desarrollada en React con una lógica de estados avanzada.</p>
+                    <a href="https://jugando-js.netlify.app/" target="_blank">Ver Proyecto</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>CRUD & Login System</h3>
+                    <p>Sistema de gestión y autenticación robusto utilizando Node.js, Express y base de datos SQLite.</p>
+                    <a href="https://crud-login-murex.vercel.app/" target="_blank">Ver Proyecto</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <h2>Mis Habilidades</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tecnologías Dominadas</th>
+                        <th>Tecnologías por Aprender</th>
+                        <th>Hobbies</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Python, JavaScript, Node.js</td>
+                        <td>React, SQLite/SQL</td>
+                        <td>Ciclismo, CrossFit</td>
+                    </tr>
+                    <tr>
+                        <td>HTML5, CSS3, Git</td>
+                        <td>Django, FastAPI</td>
+                        <td>Lectura, Viajar</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Comentario 4: Formulario de contacto para reclutadores y clientes. 
+             Mejora futura: Validar los campos en tiempo real antes del envío mediante JavaScript. -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="apellido">Apellido:</label>
+                    <input type="text" id="apellido" name="apellido" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono">
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <section id="especialidades">
+            <h2>Especialidades</h2>
+            <div class="flex-especialidades">
+                <div class="especialidad">
+                    <h3>Backend & Lógica</h3>
+                    <div class="icon-placeholder">⚙️</div>
+                    <p>Arquitectura de sistemas robustos y eficientes utilizando Python y Node.js, con un fuerte enfoque en escalabilidad y rendimiento.</p>
+                </div>
+                <div class="especialidad">
+                    <h3>Agentes de IA</h3>
+                    <div class="icon-placeholder">🤖</div>
+                    <p>Diseño e integración de agentes autónomos y flujos de trabajo inteligentes potenciados por modelos de lenguaje (LLMs).</p>
+                </div>
+                <div class="especialidad">
+                    <h3>Sistemas de Seguridad</h3>
+                    <div class="icon-placeholder">🛡️</div>
+                    <p>Desarrollo de software integrado para control de acceso y monitoreo, combinando hardware de seguridad con interfaces modernas.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Guillermo Novillo - Todos los derechos reservados.</p>
+        <div class="footer-links">
+            <a href="https://github.com/guinovi" target="_blank">GitHub</a> | 
+            <a href="https://www.linkedin.com/in/guillermo-novillo-551367144/" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+
+</body>
+</html>
